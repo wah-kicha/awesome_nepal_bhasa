@@ -11,7 +11,8 @@ Tools and standards supporting **Devanagari (`Deva`)**, **Prachalit Nepal Lipi (
 ## Keyboards & Input Methods
 
 - [nepa-keyboard](https://github.com/nepa-keyboard) *(GitHub)* — Open-source offline keyboard project for languages/scripts of Nepal, including Devanagari ↔ Newa / Prachalit mapping tables and orthography rules.
-- **Keyman (*Newa Traditional*)** — Cross-platform input method (Windows, macOS, Linux, Android, iOS) for typing Unicode Newa (`U+11400–U+1147F`).
+- **Keyman (*Newa Traditional* & *Newa Romanized*) + KeymanWeb** — Cross-platform input methods (Windows, macOS, Linux, Android, iOS, and browser) for typing Unicode Newa (`U+11400–U+1147F`).
+- **Linux IBus / Fcitx (`m17n-db`, `ibus-m17n`, `fcitx-m17n`)** — Regional traditional and romanized input layouts integrated via `m17n`.
 
 ## Converters & Legacy Font Tools
 

@@ -20,6 +20,11 @@ Key academic publications involving **Nepal Bhasa (Newari)**, **Prachalit Nepal 
 - **A Grammar of Dolakha Newar** — Carol Genetti *(electronic wordlist on [Zenodo](https://doi.org/10.5281/zenodo.815510))*.
 - **A Dictionary of the Classical Newārī** *(1936)* & **A Grammar of the Classical Newārī** *(1941)* — Hans Jørgensen *(cataloged on Glottolog)*.
 
+## Morphosyntax & Egophoricity (Conjunct/Disjunct)
+
+- **Person Markers: Finite Conjunct and Disjunct Verb Forms in Newari** *(1980)* — Austin Hale. Foundational formalization of the conjunct/disjunct alternation in Newari finite verbs.
+- **The Concept of Intentional Action in the Grammar of Kathmandu Newari** *(1991)* — David Hargreaves. Seminal analysis of intentionality, indexicality, and egophoricity in Kathmandu Newari.
+
 ## Sociolinguistics, Policy & Education (NepJOL)
 
 - *Nepal Bhasa as a Medium of Instruction: A Linguistic Ecology Perspective on Policy Provisions and Community Practices* — *Journal of Nepalese Studies* (NepJOL).

@@ -20,3 +20,10 @@
 ### Translators & Phrasebooks
 - **Nepal Bhasa Newari Translator** — Phrase/text translation helper with camera/OCR tools.
 - **Nepalbhasa Newari English Tran** — English ↔ Newari translation helper for learners and travelers.
+
+## Apple App Store (iOS / iPadOS)
+
+- **Nepalbhasa** *(by Dabuli)* — Nepal Bhasa learning & reference app with English and Nepali support.
+- **Nepal Lipi - Ranjana Lipi** — Devanagari → Prachalit Nepal Lipi & Ranjana converter with stickers, backgrounds, and community features.
+- **Nepal Lipi Keyboard** — iPhone/iPad keyboard extension for typing directly in Nepal Lipi (`Newa`).
+- **Eng - Nepalbhasa (Newari) Tran** — English ↔ Nepal Bhasa translation utility.

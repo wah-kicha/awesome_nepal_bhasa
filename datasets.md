@@ -38,9 +38,13 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 - [prabhashj07/newari_dataset (technology domain)](https://github.com/prabhashj07/newari_dataset/blob/main/data/domains/technology/data_technology.json) *(GitHub)* — Domain-specific technology dataset (JSON).
 - [matinasawr/Newari](https://github.com/matinasawr/Newari/tree/main) *(GitHub)* — Community attempt at Wiktionary-derived Newari data.
 - **OPUS / Tatoeba** — Community-contributed parallel sentences and Wikimedia-derived bitexts for low-resource languages (`new`).
+- **UDHR (`new`)** — Official UN / OHCHR Universal Declaration of Human Rights translation in Newari (Nepal Bhasa).
+- **eBible (`new`)** — Digital Newar/Newari Bible texts (Nepal Bible Society / Wycliffe Bible Translators).
+- **Translatewiki.net (`new`)** — Open-source software UI localization strings in Nepal Bhasa (`नेपाल भाषा`).
 
 ## Speech & ASR
 
+- **Mozilla Common Voice (`new`)** — Open-source community voice collection tracking for Newari (`new`).
 - [ilprl/nwacha-muna](https://github.com/ilprl/nwacha-muna) *(GitHub)* & [Nwāchā Munā Collection](https://huggingface.co/collections/ilprl-docse/nwacha-muna) *(Hugging Face)* — **Nwāchā Munā** manually transcribed Devanagari speech corpus (~5.39 hrs, 5,727 utterances across Patan, Banepa, Dhulikhel, Panauti; KU ILPRL). Paper: [arXiv:2603.07554](https://arxiv.org/abs/2603.07554).
 - [Diaspora Kathmandu Newar 2019](https://doi.org/10.5281/zenodo.10611827) *(Zenodo)* — Audio/video recordings and transcriptions of Kathmandu Newar in diaspora (London; Nathan Hill & Alexander James O'Neill).
 - [rishikesh/newari-data](https://www.kaggle.com/datasets/rishikesh/newari-data) *(Kaggle)* — Lightweight NeMo manifest/config metadata (`test_nemo.json`) for Newari speech experiments.
@@ -49,6 +53,9 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 ## OCR, Scripts & Manuscripts
 
 - [OCR Model and Ground Truth for Pracalit (16th–19th c. Manuscripts)](https://doi.org/10.5281/zenodo.6958434) *(Zenodo)* — Ground truth and Transkribus/PyLaia models for historical Sanskrit and Newar manuscripts in Prachalit script.
+- **Rañjanā Lipi Dataset (RLD)** *(Kaggle)* — Isolated character images developed with Nepal Lipi Guthi covering vowels (*Ma:Aakha*), consonants (*Ba:Aakha*), and numerals.
+- **Ranjana script 64×64** *(Kaggle)* — Character-recognition image dataset for Ranjana consonants, vowels, and numerals.
+- **Nepal Script Text Dataset** *(Kaggle)* — Text/character dataset for traditional scripts of Nepal.
 - **Ranjana Script Handwritten Character Dataset (RHCD)** — Public handwritten character dataset introduced by Bati & Dawadi (2023) for CNN recognition *(see [papers.md](papers.md))*.
 - **Nepal Script Ancient Artifacts Dataset** — 5,200+ text lines from stone inscriptions, manuscripts, and copper plates (Nakarmi et al., 2026; *see [papers.md](papers.md)*).
 

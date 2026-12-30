@@ -18,9 +18,17 @@
   - *Nepalbhāsa: A Monosyllabic Language* — Vishnu Chitrakar
   - *Nepal Bhasa Saphu* (handwritten Buddhist manuscript)
 - **Digital Himalaya / Archive Nepal** — Himalayan anthropology archives and *Ancient Nepal* journal (epigraphy, historical documents, manuscript studies).
+- **NGMPP / NGMCP (Nepal–German Manuscript Preservation & Cataloguing Projects)** — Over 180,000 microfilmed endangered manuscripts including extensive Newari collections (National Archives Kathmandu, State Library Berlin, BDRC mirrors).
+- **Cambridge Digital Library (South Asian Manuscripts)** — Digitized palm-leaf and paper Newar manuscripts, including bilingual Sanskrit–Newari legal and lexicographical commentaries (*Mānavanyāyaśāstraṭīkā*, *Amarakoṣa*).
+- **Asa Archives (Kathmandu)** — Thousands of historical Newari script manuscripts undergoing UNESCO/Wikimedia-backed open digitization and Transkribus transcription.
 - **Dhamma Digital** — Digitized Buddhist literature and periodicals in Nepal Bhasa (*Dharmakirti*, *Anandabhoomi*).
 
-## News & Cultural Media
+## Organizations, Learning Channels & Media
 
+- **Nepal Lipi Guthi** — Epigraphic and script-preservation center teaching and archiving Prachalit Nepal Lipi and Ranjana.
+- **World Newah Organization (WNO)** — International umbrella network (`wnewah.org`) with conferences, cultural events, and community media on YouTube.
+- **nepal-lipi.com** — Step-by-step animated guides for learning Prachalit / Nepal Lipi.
+- **BINAAABI** *(YouTube)* — Beginner-friendly Nepal Bhasa conversational lessons.
+- **Sushant Pradhan Podcast (Ep. 285)** — Interview with Pabitra Kasaa introducing Nepal Bhasa pronunciation, tenses, and vocabulary.
 - [NepalMandal.com](https://www.nepalmandal.com/) — News, culture, and heritage portal in/about Nepal Mandal and Nepal Bhasa.
 - **Nepal Bhasa Times** — News media published in Nepal Bhasa.
