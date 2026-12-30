@@ -1,0 +1,20 @@
+# Research Papers & Benchmarks
+
+Key academic publications involving **Nepal Bhasa (Newari)**, **Prachalit Nepal Lipi**, and **Ranjana Lipi**.
+
+## Speech & ASR
+
+- **Nwāchā Munā: A Devanagari Speech Corpus and Proximal Transfer Benchmark for Nepal Bhasa ASR** *(2026)* — Sharma, Shrestha, Poudel, Tiwari, Shrestha, Ghimire, Bal (Kathmandu University ILPRL). Introduces 5.39 hrs (5,727 utterances) in Devanagari and evaluates proximal cross-lingual transfer from Nepali. [arXiv:2603.07554](https://arxiv.org/abs/2603.07554)
+- **Meelen et al. (2024)** — Foundational ASR work tailored to Newari *(cited in Nwāchā Munā)*.
+
+## OCR & Historical Scripts
+
+- **Nepal Script Text Recognition from Ancient Artifacts: Challenges and Opportunities** *(ACL Anthology, 2026)* — Nakarmi et al. (KU). Dataset of 5,200+ text lines from ancient stone inscriptions, manuscripts, and copper plates with YOLOv8 + CRNN-CTC recognition.
+- **Ranjana Script Handwritten Character Datasets (RHCD)** *(2023)* — Bati & Dawadi. Public handwritten Ranjana dataset with CNN evaluation.
+- **Offline Rañjanā Lipi Handwritten Character Recognition (ORLHCR)** — Deep transfer-learning benchmarks (ResNet50, VGG19, InceptionV3) on Ranjana vowels, consonants, and numerals.
+
+## Lexicons & Comparative Linguistics
+
+- **Comparative Wordlist of Newari Varieties** *(2023)* — Liu, Jacques & List. CLDF/Concepticon dataset published as [lexibank/liunewari](https://github.com/lexibank/liunewari).
+- **A Dictionary of Contemporary Newari, Newari–English** *(1994)* — Köhler & Shresthacarya *(wordlist on [Zenodo](https://doi.org/10.5281/zenodo.815581))*.
+- **A Grammar of Dolakha Newar** — Carol Genetti *(electronic wordlist on [Zenodo](https://doi.org/10.5281/zenodo.815510))*.

@@ -1,0 +1,48 @@
+# Datasets & Corpora
+
+Curated datasets for **Nepal Bhasa (Newari / `new`)** organized by modality and task.
+
+## Text Corpora
+
+- [sapradhan/nepalbhasa-corpus](https://github.com/sapradhan/nepalbhasa-corpus) — Scraped Nepal Bhasa Mandal and Nepal Bhasa Times corpus *(needs data updates)*.
+- [DOAIxILPRL-KU/newari_test](https://huggingface.co/datasets/DOAIxILPRL-KU/newari_test) *(Hugging Face)* — Basic compiled Newari text data for LLM pretraining.
+- [Literature scraped text corpus for Newari language](https://www.kaggle.com/datasets/prageshshrestha/literature-scraped-text-corpus-for-newari-language) *(Kaggle)* — Text-only corpus combining Nwāchā Munā transcripts (no audio) with digitized older Newari literature.
+
+## Word-Level Data, Dictionaries & Linguistic Databases
+
+- [Wordlist of Contemporary Kathmandu Newari](https://doi.org/10.5281/zenodo.815581) *(Zenodo)* — Digital wordlist compiled by Ulrike Köhler from *A Dictionary of Contemporary Newari, Newari–English* (Köhler & Shresthacarya, 1994).
+- [Wordlist of Dolakha Newar](https://doi.org/10.5281/zenodo.815510) *(Zenodo)* — Electronic wordlist accompanying Carol Genetti's *A Grammar of Dolakha Newar*.
+- [lexibank/liunewari](https://github.com/lexibank/liunewari) *(GitHub / CLDF)* — Comparative wordlist across 4 Newari varieties, 180 Concepticon concepts, 800+ lexemes, BIPA/CLTS phonetic transcription *(Romanized/IPA)*.
+- [cldf-datasets/wals](https://github.com/cldf-datasets/wals) *(GitHub / CLDF)* — World Atlas of Language Structures typological entries for Newar (`newa1246`).
+- [lexibank/lexibank-analysed](https://github.com/lexibank/lexibank-analysed) *(GitHub / CLDF)* — Cross-linguistic Sino-Tibetan lexical aggregations including Newar.
+- [mdhrsimon/Nepal-Bhasa-Learning (Newari_Dataset)](https://github.com/mdhrsimon/Nepal-Bhasa-Learning/tree/main/backend/newa_bhasa/Newari_Dataset) *(GitHub)* — Basic Newari words with images, app-ready.
+- [asis2016/nepalbhasa.io (dictionary.csv)](https://github.com/asis2016/nepalbhasa.io/blob/main/assets/dictionary/dictionary.csv) *(GitHub)* — Sample dictionary CSV.
+
+## Parallel & Phrase Datasets
+
+- [drishyakarki/newari-english-bilingual-Translation](https://github.com/drishyakarki/newari-english-bilingual-Translation/blob/main/data/english-newari.csv) *(GitHub)* — English–Newari bilingual CSV.
+- [sujankhatiwada4x/English_to_Newari_translator](https://github.com/sujankhatiwada4x/English_to_Newari_translator/blob/main/big_dataset_clean.txt) *(GitHub)* — Cleaned English-to-Newari parallel text file.
+- [prabhashj07/newari_dataset (technology domain)](https://github.com/prabhashj07/newari_dataset/blob/main/data/domains/technology/data_technology.json) *(GitHub)* — Domain-specific technology dataset (JSON).
+- [matinasawr/Newari](https://github.com/matinasawr/Newari/tree/main) *(GitHub)* — Community attempt at Wiktionary-derived Newari data.
+
+## Speech & ASR
+
+- [ilprl/nwacha-muna](https://github.com/ilprl/nwacha-muna) *(GitHub)* & [Nwāchā Munā Collection](https://huggingface.co/collections/ilprl-docse/nwacha-muna) *(Hugging Face)* — **Nwāchā Munā** manually transcribed Devanagari speech corpus (~5.39 hrs, 5,727 utterances across Patan, Banepa, Dhulikhel, Panauti; KU ILPRL). Paper: [arXiv:2603.07554](https://arxiv.org/abs/2603.07554).
+- [Diaspora Kathmandu Newar 2019](https://doi.org/10.5281/zenodo.10611827) *(Zenodo)* — Audio/video recordings and transcriptions of Kathmandu Newar in diaspora (London; Nathan Hill & Alexander James O'Neill).
+- [rishikesh/newari-data](https://www.kaggle.com/datasets/rishikesh/newari-data) *(Kaggle)* — Lightweight NeMo manifest/config metadata (`test_nemo.json`) for Newari speech experiments.
+- [PrageshShrestha/newari_dataset (all_sentence.txt)](https://github.com/PrageshShrestha/newari_dataset/blob/main/all_sentence.txt) *(GitHub)* — Sentence list used alongside ASR work.
+
+## OCR, Scripts & Manuscripts
+
+- [OCR Model and Ground Truth for Pracalit (16th–19th c. Manuscripts)](https://doi.org/10.5281/zenodo.6958434) *(Zenodo)* — Ground truth and Transkribus/PyLaia models for historical Sanskrit and Newar manuscripts in Prachalit script.
+- **Ranjana Script Handwritten Character Dataset (RHCD)** — Public handwritten character dataset introduced by Bati & Dawadi (2023) for CNN recognition *(see [papers.md](papers.md))*.
+- **Nepal Script Ancient Artifacts Dataset** — 5,200+ text lines from stone inscriptions, manuscripts, and copper plates (Nakarmi et al., 2026; *see [papers.md](papers.md)*).
+
+## Images & Culture
+
+- [sushanttwayana/Newari_Food_Detection_Classification_YOLO_Resnet](https://github.com/sushanttwayana/Newari_Food_Detection_Classification_YOLO_Resnet/tree/main/app/images) *(GitHub)* — Newari food images for detection/classification.
+- [sujatashiwakoti/Foodify](https://github.com/sujatashiwakoti/Foodify/tree/main/foodify/assets/images/products) *(GitHub)* — Newari food/product images.
+
+## Calendar
+
+- [dyo78/Newari-calendr](https://github.com/dyo78/Newari-calendr/blob/main/script.js) *(GitHub)* — Nepal Sambat / Newari calendar reference data and JS logic.
