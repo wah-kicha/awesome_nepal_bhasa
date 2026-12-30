@@ -1,20 +1,33 @@
-# Datasets & Corpora
+# Datasets, Corpora & Multilingual Archives
 
-Curated datasets for **Nepal Bhasa (Newari / `new`)** organized by modality and task.
+Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by modality and task.
 
-## Text Corpora
+## Dedicated Newari Text Corpora
 
 - [sapradhan/nepalbhasa-corpus](https://github.com/sapradhan/nepalbhasa-corpus) — Scraped Nepal Bhasa Mandal and Nepal Bhasa Times corpus *(needs data updates)*.
-- [DOAIxILPRL-KU/newari_test](https://huggingface.co/datasets/DOAIxILPRL-KU/newari_test) *(Hugging Face)* — Basic compiled Newari text data for LLM pretraining.
+- [DOAIxILPRL-KU/newari_test](https://huggingface.co/datasets/DOAIxILPRL-KU/newari_test) *(Hugging Face)* — Compiled Newari text data for LLM pretraining.
 - [Literature scraped text corpus for Newari language](https://www.kaggle.com/datasets/prageshshrestha/literature-scraped-text-corpus-for-newari-language) *(Kaggle)* — Text-only corpus combining Nwāchā Munā transcripts (no audio) with digitized older Newari literature.
+- **Hugging Face `nepal-bhasa` tag** — Includes community low-resource text/NER uploads (e.g. contributor `SughamKharel`).
 
-## Word-Level Data, Dictionaries & Linguistic Databases
+## Large Multilingual Corpora Containing `new_Deva` / `new`
+
+- **FineWeb-2** *(Hugging Face)* — Common Crawl–based multilingual corpus with a `new_Deva` split (used for Newari tokenizers and adapted small models).
+- **MADLAD-400** *(Google)* — Audited 400+ language corpus including `new_Deva`; also leveraged by Wikimedia **MinT** for Newari Wikipedia translation.
+- **Glot500** — 500+ language corpus and model suite covering low-resource `new_Deva` (paired with **GlotLID** language ID).
+- **Goldfish (`new_deva`)** *(Hugging Face)* — Monolingual low-resource model family built by pooling sources including Glot500, OSCAR, Wikipedia dumps, and MADLAD-400.
+- **Omnilingual ASR** — Speech dataset tagging Newari in Devanagari as `new_Deva`.
+- **Newar Wikipedia dumps** (`new.wikipedia.org`) — Wikimedia XML dumps frequently reused across OPUS, WikiMatrix, and low-resource pretraining.
+- **OSCAR / CulturaX / HPLT** — Large Common Crawl / Internet Archive web corpora pooled alongside the above for low-resource language modeling.
+
+## Word-Level Data, Dictionaries & Comparative Linguistic Databases
 
 - [Wordlist of Contemporary Kathmandu Newari](https://doi.org/10.5281/zenodo.815581) *(Zenodo)* — Digital wordlist compiled by Ulrike Köhler from *A Dictionary of Contemporary Newari, Newari–English* (Köhler & Shresthacarya, 1994).
 - [Wordlist of Dolakha Newar](https://doi.org/10.5281/zenodo.815510) *(Zenodo)* — Electronic wordlist accompanying Carol Genetti's *A Grammar of Dolakha Newar*.
-- [lexibank/liunewari](https://github.com/lexibank/liunewari) *(GitHub / CLDF)* — Comparative wordlist across 4 Newari varieties, 180 Concepticon concepts, 800+ lexemes, BIPA/CLTS phonetic transcription *(Romanized/IPA)*.
+- [lexibank/liunewari](https://github.com/lexibank/liunewari) *(GitHub / CLDF)* — Comparative wordlist across 4 Newari varieties, 180 Concepticon concepts (`Sagart-2019-250`), 800+ lexemes, BIPA/CLTS phonetic transcription *(Romanized/IPA)*.
 - [cldf-datasets/wals](https://github.com/cldf-datasets/wals) *(GitHub / CLDF)* — World Atlas of Language Structures typological entries for Newar (`newa1246`).
 - [lexibank/lexibank-analysed](https://github.com/lexibank/lexibank-analysed) *(GitHub / CLDF)* — Cross-linguistic Sino-Tibetan lexical aggregations including Newar.
+- **STEDT (Sino-Tibetan Etymological Dictionary and Thesaurus)** — UC Berkeley historical-comparative database covering Classical and Modern Newari lexical items and sound correspondences.
+- **Glottolog (`newa1246`)** — Genealogical classification, dialect profiles (Kathmandu Valley & Dolakha Newari), and bibliographic index.
 - [mdhrsimon/Nepal-Bhasa-Learning (Newari_Dataset)](https://github.com/mdhrsimon/Nepal-Bhasa-Learning/tree/main/backend/newa_bhasa/Newari_Dataset) *(GitHub)* — Basic Newari words with images, app-ready.
 - [asis2016/nepalbhasa.io (dictionary.csv)](https://github.com/asis2016/nepalbhasa.io/blob/main/assets/dictionary/dictionary.csv) *(GitHub)* — Sample dictionary CSV.
 
@@ -24,6 +37,7 @@ Curated datasets for **Nepal Bhasa (Newari / `new`)** organized by modality and 
 - [sujankhatiwada4x/English_to_Newari_translator](https://github.com/sujankhatiwada4x/English_to_Newari_translator/blob/main/big_dataset_clean.txt) *(GitHub)* — Cleaned English-to-Newari parallel text file.
 - [prabhashj07/newari_dataset (technology domain)](https://github.com/prabhashj07/newari_dataset/blob/main/data/domains/technology/data_technology.json) *(GitHub)* — Domain-specific technology dataset (JSON).
 - [matinasawr/Newari](https://github.com/matinasawr/Newari/tree/main) *(GitHub)* — Community attempt at Wiktionary-derived Newari data.
+- **OPUS / Tatoeba** — Community-contributed parallel sentences and Wikimedia-derived bitexts for low-resource languages (`new`).
 
 ## Speech & ASR
 

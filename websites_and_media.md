@@ -1,7 +1,26 @@
-# Websites, Dictionaries, Scripts & Media
+# Websites, Digital Archives, Dictionaries & Media
 
-- [nepalbhasa.org (Dabuli)](https://nepalbhasa.org/) — Community platform featuring online Nepal Bhasa–English–Nepali dictionaries, word origins, proverbs, audio pronunciations, learning tools, and script converters.
+## Online Dictionaries & Learning Portals
+
+- [nepalbhasa.org (Dabuli)](https://nepalbhasa.org/) — Community platform featuring online Nepal Bhasa–English–Nepali dictionaries, word origins, proverbs, audio pronunciations, dialects (incl. Dolakha & Bhaktapur), learning tools, and script converters.
 - [Callijatra Foundation](https://callijatra.org.np/) — Youth-led calligraphy studio and cultural movement reviving Ranjana and Prachalit Nepal Lipi through digital fonts, tools, festivals, and workshops.
-- [Newar Wikipedia (`new.wikipedia.org`)](https://new.wikipedia.org/) — Open encyclopedia in Nepal Bhasa.
-- [NepalMandal.com](https://www.nepalmandal.com/) — News, culture, and heritage portal in/about Nepal Mandal and Nepal Bhasa.
+- [Newar Wikipedia (`new.wikipedia.org`)](https://new.wikipedia.org/) — Open encyclopedia in Nepal Bhasa (also supported by Wikimedia MinT machine translation via MADLAD-400).
 - **Google Translate — Nepalbhasa (Newari)** — Added in Google's 110-language expansion (Devanagari script).
+
+## Digital Book & Manuscript Archives
+
+- **Internet Archive (`archive.org`)** — Scanned grammars, dictionaries, and manuscripts, including:
+  - *Nepalbhasa Vyakarana* — Tuyu Bahadur Maharjan (Nepalbhasa Academy)
+  - *Nepalbhasha Vyakarana* — Dr. Sunder Krishna Joshi (Nepal Academy)
+  - *Nepalbhasha Vyakarana* — Shukra Raj Shastri
+  - *Nepali Nepalbhasha Shabdavali* — ed. Krishna Prakash Shrestha
+  - *Nepali–Newa Bhasha Shabdavali* — Bal Krishna Halwai
+  - *Nepalbhāsa: A Monosyllabic Language* — Vishnu Chitrakar
+  - *Nepal Bhasa Saphu* (handwritten Buddhist manuscript)
+- **Digital Himalaya / Archive Nepal** — Himalayan anthropology archives and *Ancient Nepal* journal (epigraphy, historical documents, manuscript studies).
+- **Dhamma Digital** — Digitized Buddhist literature and periodicals in Nepal Bhasa (*Dharmakirti*, *Anandabhoomi*).
+
+## News & Cultural Media
+
+- [NepalMandal.com](https://www.nepalmandal.com/) — News, culture, and heritage portal in/about Nepal Mandal and Nepal Bhasa.
+- **Nepal Bhasa Times** — News media published in Nepal Bhasa.
