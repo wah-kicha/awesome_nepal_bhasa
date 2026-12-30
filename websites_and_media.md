@@ -35,6 +35,24 @@ All links below were individually searched and verified against live pages (dead
   - [Suddhan Chwegu Sutra — Satya Mohan Joshi](https://archive.org/details/SuddhanChweguSutraBySatyaMohanJoshi)
   - [Nepalbhasha Nhoo Baakhanya Vikasya Palaa — Janak Lal Vaidya](https://archive.org/details/NepalbhashaNhooBaakhanyaVikasyaPalaaArticleByJanakLalVaidya)
   - [Gender & Sexuality Terminologies in Nepal Bhasa](https://archive.org/details/nepalbhasa-genderandsexuality)
+  - **Major Collections**: [Asa Archives](https://archive.org/details/asa-archives) · [Nepal Bhasa Books, Periodicals & Inscriptions](https://archive.org/details/nepalbhasatexts) · [Nepal Bhasa Historic Images](https://archive.org/details/nepal-bhasa-images) · [Papers of Nepalese Merchants in Old Tibet](https://archive.org/details/lhasa-newapapers)
+  - **Key Dictionaries, Epigraphy & Monographs**:
+    - [Newar–Nepali–English Shabdakosh (Nepal Academy)](https://archive.org/details/NewarNepaliAngrejiShabdakoshNepalAcademy)
+    - [English, Nepali, and Newari: A Comparison — Shishir Kumar Sthapit](https://archive.org/details/EnglishNepaliAndNewariAComparisonAndItsPedagogicApplicationsShishirKumarSthapit)
+    - [A Grammar of Pahari — Omkareshwor Shrestha](https://archive.org/details/AGrammarOfPahariPhDDissertationByOmkareshworShrestha)
+    - [Gopalaraja Vamsavali — Dhanavajra Vajracarya & Kamal P. Malla](https://archive.org/details/GopalarajaVamsavaliDhanavajraVajracaryaAndKamalP..Malla)
+    - [Licchavikalaka Abhilekha — Dhanavajra Vajracharya](https://archive.org/details/LicchavikalakaAbhilekhaDhanavajraVajracharya)
+    - [Asha Saphookuthiya Abhilekh — Janak Lal Vaidya & Prem Bahadur Kasa](https://archive.org/details/asha-saphookuthiya-abhilekh-granthaya-varnanatmak-dhalah-by-janak-lal-vaidya-and)
+    - [Nevarigitimanjari](https://archive.org/details/NevarigitimanjariSiegfriedLienhard) · [Songs of Nepal](https://archive.org/details/SongsOfNepalBySiegfriedLienhard) — Siegfried Lienhard
+    - [Karunamaya](https://archive.org/details/KarunamayaTheCultOfAvalokitesvaraMatsyendranathInTheValleyOfNepalByJohnK.Locke) · [Buddhist Monasteries of Nepal (Bahas & Bahis)](https://archive.org/details/BuddhistMonasteriesOfNepalSurveyOfBahasAndBahisOfKathmanduValleyByJohnK.Locke) — John K. Locke
+    - [Traditional Architecture of the Kathmandu Valley — Wolfgang Korn](https://archive.org/details/TraditionalArchitectureOfTheKathmanduValleyByWolfgangKorn_201712)
+    - [Elements of Nepalese Temple Architecture — Purusottam Dangol](https://archive.org/details/ElementsOfNepaleseTempleArchitectureByPurusottamDangol)
+    - [Monk, Householder and Tantric Priest](https://archive.org/details/monkhouseholderandtantricpriestbydavidgellner) · [Rebuilding Buddhism](https://archive.org/details/RebuildingBuddhismTheTheravadaMovementInTwentiethCenturyNepalBySarahLeVineAndDavidN.Gellner) · [Contested Hierarchies](https://archive.org/details/ContestedHierarchiesACollaborativeEthnographyOfCasteAmongTheNewarsOfKathmanduEdi) — David Gellner et al.
+    - [The Sacred Town of Sankhu — Bal Gopal Shrestha](https://archive.org/details/TheSacredTownOfSankhuTheAnthropologyOfNewarRitualReligionAndSocietyInNepalByBalGopalShrestha)
+    - [The Tuladhars of Kathmandu — Todd Lewis](https://archive.org/details/TheTuladharsOfKathmanduAStudyOfBuddhistTraditionInANewarMerchantCommunityToddLewis)
+    - [The Newars of Nepal (1959) — Gopal Singh Nepali](https://archive.org/details/TheNewarsOfNepalPhDDisserttationUniversityOfBombay1959ByGopalSinghNepali)
+    - [The Gilded Buddha (Newar Metal Casters) — Alex R. Furger](https://archive.org/details/TheGildedBuddhaTheTraditionalArtOfTheNewarMetalCastersInNepalAlexR.Furger)
+    - [Nepalka Newarharu: Pahichan ra Prishthabhoomi — Tulasi Narayan Shrestha](https://archive.org/details/nepalka-newarharu-pahichan-ra-prishthabhoomi-by-tulasi-narayan-shrestha)
 - [Archive Nepal — Nepalbhasa Manuscript Project](https://www.archivenepal.org/projectmanuscript2) — Open digitization and transcription initiative for historical Nepal Bhasa manuscripts.
 - [Bloom Library — Newar (`new`)](https://bloomlibrary.org/language:new) — Free leveled illustrated digital children's books in Nepal Bhasa.
 - [E-Pustakalaya (OLE Nepal)](https://pustakalaya.org/en/) — [Nepal Bhasa (`नेपालभाषा (नेवारी)`) Filtered Collection](https://pustakalaya.org/en/search/?q=&selected_facets=language_exact%3A%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE+%28%E0%A4%A8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80%29): 26 free Creative Commons documents in Devanagari, including Grades 1–5 *लुँहिति* Nepal Bhasa textbooks, *परियत्ति शिक्षा* (Parts 1–3), Jataka/Buddhist texts (*विधुर जातक*, *पुग्गलपञ्ञत्ति*), and poetry/essays (*नेवा: संस्कृतिया हलंज्वलं*, *शारदा मासिक २०६४ कार्तिक*, *कवि रामजी प्रधानाङ्गया डायरी*). *(Project overview: [olenepal.org](https://olenepal.org/digital-learning-solutions/e-pustakalaya/))*
@@ -63,6 +81,8 @@ All links below were individually searched and verified against live pages (dead
 - [Nepal Sambat (`nepalsambat.com`)](https://www.nepalsambat.com/) — Lunar calendar portal tracking daily tithi/panchang and Nepal Sambat festivals.
 - [Jatralaya](https://www.jatralaya.com/) — Interactive archive documenting Kathmandu Valley jatras, Nepali Patro, and traditional culture.
 - [Nepal Bhasa Times](https://nepalbhasatimes.com/) — Daily online news portal publishing in Nepal Bhasa.
+- [Lahananews (`लहना न्युज` / हिसि मिडिया)](https://lahananews.com/) — Active online Nepal Bhasa news, culture, and literary portal.
+- [Nepal Bhasa Patrika](https://nepalbhasapatrika.com/) — Digital edition of Nepal Bhasa's historic first daily newspaper.
 - [Elohan Prakashan (Nepalbhasa Portal)](https://elohanprakashan.com.np/) — Nepal Bhasa portal for literary essays, book reviews, and cultural updates.
 - [NepalMandal.com](https://www.nepalmandal.com/) — News, culture, and heritage portal in/about Nepal Mandal and Nepal Bhasa.
 

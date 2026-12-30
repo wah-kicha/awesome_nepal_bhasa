@@ -4,6 +4,14 @@
 
 - [elegeiac/CS6P05-FYP-Nepal-Bhasa-Learning-Backend](https://github.com/elegeiac/CS6P05-FYP-Nepal-Bhasa-Learning-Backend) — Backend with characters & audio dataset for Nepal Bhasa learning.
 - [elegeiac/CS6P05-FYP-Nepal-Bhasa-Language-Learning](https://github.com/elegeiac/CS6P05-FYP-Nepal-Bhasa-Language-Learning) — Frontend mobile/web app for learning Nepal Bhasa.
+- [Suyogyart/multilingual-keyboard-ios](https://github.com/Suyogyart/multilingual-keyboard-ios) — Swift iOS keyboard supporting Nepal Bhasa, Nepali, and English.
+- [nimeshakya/sayq-newa](https://github.com/nimeshakya/sayq-newa) — TypeScript online Nepal Bhasa (Newa) learning platform.
+- [Jasperaj/jwojolapa-releases](https://github.com/Jasperaj/jwojolapa-releases) — Jwojolapa Android app releases for learning Nepal Bhasa / Newari.
+- [sssss0008/Learn-Nepal-Bhasa-Newa-](https://github.com/sssss0008/Learn-Nepal-Bhasa-Newa-) — Kotlin Android app for learning Nepal Bhasa.
+- [theaayushdev/NepaBhasa](https://github.com/theaayushdev/NepaBhasa) — Flutter tourism, culture, and language preservation app.
+- [JubishaPrajapati/Hackathon-NewaQuiz](https://github.com/JubishaPrajapati/Hackathon-NewaQuiz) — JavaScript quiz app for learning Nepal Bhasa.
+- [dkafle/learn-newari-nepal-bhasa](https://github.com/dkafle/learn-newari-nepal-bhasa) — Python self-study repo for Newari / Nepal Bhasa.
+- [s0697/nepalbhasatranslator](https://github.com/s0697/nepalbhasatranslator) & [liwangpradhan/Nepalbhasa-translator](https://github.com/liwangpradhan/Nepalbhasa-translator) — Community Nepal Bhasa translator prototypes.
 
 ## Google Play Store (Android)
 

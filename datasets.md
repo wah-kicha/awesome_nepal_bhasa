@@ -35,6 +35,12 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 ## Parallel & Phrase Datasets
 
 - [drishyakarki/newari-english-bilingual-Translation](https://github.com/drishyakarki/newari-english-bilingual-Translation/blob/main/data/english-newari.csv) *(GitHub)* — English–Newari bilingual CSV.
+- [prajapati-ramesh/flickr8k-NepalBhasa-captions-dataset](https://github.com/prajapati-ramesh/flickr8k-NepalBhasa-captions-dataset) *(GitHub)* — Nepal Bhasa image captions translated from Flickr8k English captions.
+- [nepalbhasadev/nepalbhasa](https://github.com/nepalbhasadev/nepalbhasa) *(GitHub)* — Nepal Bhasa dictionary database.
+- [Suwarn/paleswan-pukhu](https://github.com/Suwarn/paleswan-pukhu) *(GitHub)* — Repository of documents related to Nepal Bhasa and its script.
+- [ilprl-docse/Nwacha_Muna_A_Newari_ASR_Dataset](https://huggingface.co/datasets/ilprl-docse/Nwacha_Muna_A_Newari_ASR_Dataset) *(Hugging Face)* — Direct HF dataset repo for Nwāchā Munā Newari ASR.
+- [rishi70612/NEWARI](https://huggingface.co/datasets/rishi70612/NEWARI) *(Hugging Face)* — Community Newari dataset upload.
+- [34data/newari-song](https://huggingface.co/datasets/34data/newari-song) *(Hugging Face)* — Newari song audio/text dataset.
 - [sujankhatiwada4x/English_to_Newari_translator](https://github.com/sujankhatiwada4x/English_to_Newari_translator/blob/main/big_dataset_clean.txt) *(GitHub)* — Cleaned English-to-Newari parallel text file.
 - [prabhashj07/newari_dataset (technology domain)](https://github.com/prabhashj07/newari_dataset/blob/main/data/domains/technology/data_technology.json) *(GitHub)* — Domain-specific technology dataset (JSON).
 - [matinasawr/Newari](https://github.com/matinasawr/Newari/tree/main) *(GitHub)* — Community attempt at Wiktionary-derived Newari data.
