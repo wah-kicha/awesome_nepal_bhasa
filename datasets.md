@@ -47,7 +47,6 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 - **Mozilla Common Voice (`new`)** — Open-source community voice collection tracking for Newari (`new`).
 - [ilprl/nwacha-muna](https://github.com/ilprl/nwacha-muna) *(GitHub)* & [Nwāchā Munā Collection](https://huggingface.co/collections/ilprl-docse/nwacha-muna) *(Hugging Face)* — **Nwāchā Munā** manually transcribed Devanagari speech corpus (~5.39 hrs, 5,727 utterances across Patan, Banepa, Dhulikhel, Panauti; KU ILPRL). Paper: [arXiv:2603.07554](https://arxiv.org/abs/2603.07554).
 - [Diaspora Kathmandu Newar 2019](https://doi.org/10.5281/zenodo.10611827) *(Zenodo)* — Audio/video recordings and transcriptions of Kathmandu Newar in diaspora (London; Nathan Hill & Alexander James O'Neill).
-- [rishikesh/newari-data](https://www.kaggle.com/datasets/rishikesh/newari-data) *(Kaggle)* — Lightweight NeMo manifest/config metadata (`test_nemo.json`) for Newari speech experiments.
 - [PrageshShrestha/newari_dataset (all_sentence.txt)](https://github.com/PrageshShrestha/newari_dataset/blob/main/all_sentence.txt) *(GitHub)* — Sentence list used alongside ASR work.
 
 ## OCR, Scripts & Manuscripts
