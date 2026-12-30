@@ -7,6 +7,7 @@ All links below were individually searched and verified against live pages (dead
 - [nepalbhasa.org (Dabuli)](https://nepalbhasa.org/) — Community platform featuring online Nepal Bhasa–English–Nepali dictionaries, word origins, proverbs, audio pronunciations, dialects (incl. Dolakha & Bhaktapur), learning tools, and script converters.
 - [Newar Cultural Encyclopedia (`newagyankosh.org`)](https://newagyankosh.org/en) — Multilingual cultural encyclopedia covering Newa heritage, crafts, technology, and language *(linked with Nepalbhasa Academy)*.
 - [Callijatra Foundation](https://callijatra.org.np/) — Youth-led calligraphy studio and cultural movement reviving Ranjana and Prachalit Nepal Lipi through digital fonts, tools, festivals, and workshops.
+- [Atlas of Endangered Alphabets — Nepal Lipi](https://www.endangeredalphabets.net/nepal-lipi/) — Overview of Nepal Lipi's history, endangerment status, and revival efforts (featuring Callijatra).
 - [Learn Newari (Semantic Creation)](https://learn-newari.semanticcreation.com/) — Free interactive web app with courses, flashcards, quizzes, and Ranjana Lipi introductions.
 - [Vocabo — Learn Nepalbhasa (Newari)](https://www.vocabo.io/new/en/learn-nepalbhasa-newari) — Free browser tool and phrase guide for learning Nepal Bhasa vocabulary while browsing.
 - [Newar Wikipedia (`new.wikipedia.org`)](https://new.wikipedia.org/) — Open encyclopedia in Nepal Bhasa (also supported by Wikimedia MinT machine translation via MADLAD-400).
@@ -65,10 +66,30 @@ All links below were individually searched and verified against live pages (dead
 - [Elohan Prakashan (Nepalbhasa Portal)](https://elohanprakashan.com.np/) — Nepal Bhasa portal for literary essays, book reviews, and cultural updates.
 - [NepalMandal.com](https://www.nepalmandal.com/) — News, culture, and heritage portal in/about Nepal Mandal and Nepal Bhasa.
 
-## Communities, YouTube & Podcasts
+## Communities, Social Media, YouTube & Podcasts
 
-- [r/Newari (Reddit)](https://www.reddit.com/r/Newari/) — Primary subreddit for the Newa community, dialects, and language questions.
-- [BINAAABI (YouTube)](https://www.youtube.com/c/BINAAABI/videos) — Beginner-friendly Nepal Bhasa conversational lessons and song breakdowns.
+### Reddit
+- [r/Newari](https://www.reddit.com/r/Newari/) — Primary subreddit for the Newa community, dialects, and Nepal Bhasa learning questions.
+- [r/newar](https://www.reddit.com/r/newar/) — Smaller secondary subreddit for Newa culture, history, and traditions.
+
+### YouTube Channels & Learning Series *(HTTP `200` verified)*
+- [BINAAABI](https://www.youtube.com/c/BINAAABI/videos) — Beginner-friendly Nepal Bhasa conversational lessons and song breakdowns.
+- [Timila Ja (`@TimilaJa`)](https://www.youtube.com/@TimilaJa) — Vocabulary, daily-use sentences, online classes, and Newa cultural preservation videos.
+- [Callijatra (`@callijatra`)](https://www.youtube.com/@callijatra) — Ranjana & Nepal Lipi workshops, calligraphy tutorials, and KMC local-curriculum lessons (*येँ देय् म्हसीके*).
+- [Pasa Puchah Guthi UK / SOAS Nepal Bhasa Series](https://www.youtube.com/watch?v=I5czLqy9IDw) & [SOAS Collaboration Lesson](https://www.youtube.com/watch?v=DpYurWjqCnQ) — Introductory Nepal Bhasa video classes for beginners.
 - [Sushant Pradhan Podcast — Ep. 285 with Pabitra Kasaa](https://www.youtube.com/watch?v=SqdD_4nVvUU) — Introductory episode covering Nepal Bhasa pronunciation, tenses, and vocabulary.
-- [Puntay Diaries (YouTube)](https://www.youtube.com/watch?v=OfTRZnPiF1k) — Cultural storytelling channel documenting Newari heritage, legends, and jatras.
-- [AashutoshBrh (YouTube)](https://www.youtube.com/watch?v=vmStljgMQNQ) — Newa skits, commentary, and heritage-focused creator content.
+- [Puntay Diaries (`@PUNTAYDIARIES`)](https://www.youtube.com/@PUNTAYDIARIES) — Cultural storytelling channel documenting Newari heritage, legends, and jatras *(featured video: [YouTube](https://www.youtube.com/watch?v=OfTRZnPiF1k))*.
+- [Gwajya: P (`@GwajyaP`)](https://www.youtube.com/@GwajyaP) — Nepal Bhasa comedy sketches and conversational shorts.
+- [AashutoshBrh (`@aashutoshbrh`)](https://www.youtube.com/@aashutoshbrh) — Newa skits, commentary, and heritage-focused creator content *(featured video: [YouTube](https://www.youtube.com/watch?v=vmStljgMQNQ))*.
+
+### Facebook, Instagram, TikTok & Quora
+*(Note: these platforms gate automated checks behind login walls; URLs below come directly from verified web search references and official site links.)*
+- **Facebook**:
+  - [NepalbhashaLearning (Group)](https://www.facebook.com/groups/NepalbhashaLearning) — Language-learning group for everyday vocabulary and translations.
+  - [Newabhasha (Page)](https://www.facebook.com/newabhasha) — Regular learning tips, phrases, and translation posts.
+  - [Callijatra (Page)](https://www.facebook.com/callijatra) — Official Facebook page for Ranjana/Prachalit workshops and typography tools.
+- **Instagram**:
+  - [@callijatra](https://www.instagram.com/callijatra) — Official Callijatra Foundation account (Ranjana & Nepal Lipi calligraphy reels and workshops).
+  - Discovery tags: `#nepalbhasa`, `#newari`, `#ranjanalipi`, `#nepallipi`.
+- **TikTok** *(discovery hashtags)*: `#nepalbhasa`, `#learnnewari`, `#ranjanalipi`, `#newaculture`.
+- **Quora**: [Newari Topic](https://www.quora.com/topic/Newari) — Q&A threads covering Nepal Bhasa vs. Nepali, naming conventions, scripts, and Newa traditions.
