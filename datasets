@@ -1,3 +1,36 @@
 Corpus : 
 
 https://github.com/sapradhan/nepalbhasa-corpus : Nepal bhasa mandal and nepal bhasa times scraped data (Needs Updates to data)
+https://huggingface.co/datasets/DOAIxILPRL-KU/newari_test : Basic data available for newari for llm pretraining compiled 
+
+
+Word Data :
+https://github.com/mdhrsimon/Nepal-Bhasa-Learning/tree/main/backend/newa_bhasa/Newari_Dataset (Basic words in Newari with images and app ready
+https://github.com/asis2016/nepalbhasa.io/blob/main/assets/dictionary/dictionary.csv sample dictionary
+https://github.com/lexibank/liunewari/blob/main/edictor/newari.tsv study but in roman 
+
+Phrase :
+https://github.com/drishyakarki/newari-english-bilingual-Translation/blob/main/data/english-newari.csv
+https://github.com/sujankhatiwada4x/English_to_Newari_translator/blob/main/big_dataset_clean.txt
+https://github.com/prabhashj07/newari_dataset/blob/main/data/domains/technology/data_technology.json
+https://github.com/matinasawr/Newari/tree/main attmpt on wikitionary
+
+ASR :
+Nwacha Muna (Put github and huggingface link here)
+https://github.com/PrageshShrestha/newari_dataset/blob/main/all_sentence.txt 
+
+
+
+
+
+image
+https://github.com/sushanttwayana/Newari_Food_Detection_Classification_YOLO_Resnet/tree/main/app/images : Newari foods 
+https://github.com/sujatashiwakoti/Foodify/tree/main/foodify/assets/images/products
+
+
+
+Calender :
+example data : https://github.com/dyo78/Newari-calendr/blob/main/script.js 
+
+
+
