@@ -51,7 +51,7 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 
 ## OCR, Scripts & Manuscripts
 
-- [OCR Model and Ground Truth for Pracalit (16th–19th c. Manuscripts)](https://doi.org/10.5281/zenodo.6958434) *(Zenodo)* — Ground truth and Transkribus/PyLaia models for historical Sanskrit and Newar manuscripts in Prachalit script.
+- [OCR Model and Ground Truth for Pracalit (16th–19th c. Manuscripts)](https://doi.org/10.5281/zenodo.6967421) *(Zenodo)* — Ground truth and Transkribus/PyLaia models for historical Sanskrit and Newar manuscripts in Prachalit script.
 - **Rañjanā Lipi Dataset (RLD)** *(Kaggle)* — Isolated character images developed with Nepal Lipi Guthi covering vowels (*Ma:Aakha*), consonants (*Ba:Aakha*), and numerals.
 - **Ranjana script 64×64** *(Kaggle)* — Character-recognition image dataset for Ranjana consonants, vowels, and numerals.
 - **Nepal Script Text Dataset** *(Kaggle)* — Text/character dataset for traditional scripts of Nepal.

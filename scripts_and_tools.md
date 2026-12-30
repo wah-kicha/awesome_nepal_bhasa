@@ -22,7 +22,7 @@ Tools and standards supporting **Devanagari (`Deva`)**, **Prachalit Nepal Lipi (
 ## OCR Pipelines
 
 - [anisharyal09/Lipi-Snap](https://github.com/anisharyal09/Lipi-Snap) *(GitHub)* — Deep-learning OCR pipeline for full-word Ranjana script recognition.
-- [Pracalit Manuscript OCR Model (Zenodo)](https://doi.org/10.5281/zenodo.6958434) — Transkribus/PyLaia model + ground truth for 16th–19th century manuscripts.
+- [Pracalit Manuscript OCR Model (Zenodo)](https://doi.org/10.5281/zenodo.6967421) — Transkribus/PyLaia model + ground truth for 16th–19th century manuscripts.
 
 ## Unicode, Language Codes & Localization Standards
 
