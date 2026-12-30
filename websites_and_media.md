@@ -24,6 +24,11 @@ All links below were individually searched and verified against live pages (dead
   - [Nepali Nepalbhasha Shabdavali — ed. Krishna Prakash Shrestha](https://archive.org/details/nepali-nepalbhasha-shabdavali-edited-by-krishna-prakash-shrestha)
   - [Nepalbhasha Vyakarana — Sunder Krishna Joshi](https://archive.org/details/NepalbhashaVyakaranaSunderKrishnaJoshi)
   - [Nepalbhasha Vyakarana — Tuyu Bahadur Maharjan](https://archive.org/details/nepalbhasha-vyakarana-by-tuyu-bahadur-maharjan)
+  - [Basic Dictionary of Nepal Bhasa (Devanagari) — Queer Youth Group, Nepal](https://archive.org/details/basic-dictionary-nepal-bhasa-devanagari)
+  - [Nepal Lipi Sangraha — Hemraj Shakyavamsha](https://archive.org/details/NepalLipiSangrahaByHemrajShakyavamsha)
+  - [Ranjana Lipi Varnamala — Hem Raj Shakya et al.](https://archive.org/details/RanjanaLipiVarnamala)
+  - [Sankshipta Nepal Lipi Parichaya — Pushpa Ratna](https://archive.org/details/SanksiptaNepalLipi)
+  - [Oldest Śrīmad Bhagavad Gītā (1492)](https://archive.org/details/oldest-srimad-bhagavad-gita-1492)
 - [Archive Nepal — Nepalbhasa Manuscript Project](https://www.archivenepal.org/projectmanuscript2) — Open digitization and transcription initiative for historical Nepal Bhasa manuscripts.
 - [Bloom Library — Newar (`new`)](https://bloomlibrary.org/language:new) — Free leveled illustrated digital children's books in Nepal Bhasa.
 - [E-Pustakalaya (OLE Nepal)](https://olenepal.org/digital-learning-solutions/e-pustakalaya/) — Free, offline-friendly digital library hosting educational materials in languages of Nepal.

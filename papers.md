@@ -27,18 +27,21 @@ Key academic publications involving **Nepal Bhasa (Newari)**, **Prachalit Nepal 
 ## Lexicons, Grammars & Comparative Linguistics
 
 - **Comparative Wordlist of Newari Varieties** *(2023)* — Liu, Jacques & List. CLDF/Concepticon dataset published as [lexibank/liunewari](https://github.com/lexibank/liunewari).
-- **A Dictionary of Classical Newari** *(2000)* — Kamal Prakash Malla (ed., Nepal Bhasha Dictionary Committee / Cwasā Pāsā). Foundational historical lexicon compiled from inscriptions, palm-leaf manuscripts, and legal documents.
-- **A Dictionary of Contemporary Newari, Newari–English** *(1994)* — Köhler & Shresthacarya *(wordlist on [Zenodo](https://doi.org/10.5281/zenodo.815581))*.
+- **A Contrastive Study of the Dolakhali and Katmandou Newari Dialects** *(Cahiers de linguistique — Asie orientale 17(2), 1988)* — Carol Genetti. Structural comparison of Dolakha and Kathmandu Newari morphology, syntax, and historical reconstruction. [DOI:10.1163/19606028-90000302](https://doi.org/10.1163/19606028-90000302)
+- **A Dictionary of Classical Newari** *(2000)* — Kamal Prakash Malla (ed., Nepal Bhasha Dictionary Committee / Cwasā Pāsā). Foundational historical lexicon compiled from inscriptions, palm-leaf manuscripts, and legal documents. [Internet Archive](https://archive.org/details/ADictionaryOfClassicalNewariKamalP.Malla)
+- **A Dictionary of Contemporary Newari, Newari–English** *(1994)* — Köhler & Shresthacarya *(wordlist on [Zenodo](https://doi.org/10.5281/zenodo.815581) · [Internet Archive](https://archive.org/details/a-dictionary-of-contemporary-newari-by-ulrike-kolver-and-ishwarananda-shresthacharya))*.
 - **A Grammar of Dolakha Newar** *(2007)* — Carol Genetti *(electronic wordlist on [Zenodo](https://doi.org/10.5281/zenodo.815510))*.
-- **A Dictionary of the Classical Newārī** *(1936)* & **A Grammar of the Classical Newārī** *(1941)* — Hans Jørgensen *(cataloged on Glottolog)*.
+- **A Dictionary of the Classical Newārī** *(1936)* & **A Grammar of the Classical Newārī** *(1941)* — Hans Jørgensen ([Dictionary](https://archive.org/details/adictionaryofclassicalnewaribyhansjorgensen) · [Grammar](https://archive.org/details/agrammaroftheclassicalnewarihansjorgensen_202003_471_E)).
 
 ## Morphosyntax & Egophoricity (Conjunct/Disjunct)
 
 - **Person Markers: Finite Conjunct and Disjunct Verb Forms in Newari** *(1980)* — Austin Hale. Foundational formalization of the conjunct/disjunct alternation in Newari finite verbs.
 - **The Concept of Intentional Action in the Grammar of Kathmandu Newari** *(1991)* — David Hargreaves. Seminal analysis of intentionality, indexicality, and egophoricity in Kathmandu Newari.
 
-## Sociolinguistics, Policy & Education (NepJOL)
+## Sociolinguistics, Policy & Education (NepJOL, TU & Open Access)
 
+- **Remembering Nepal Bhasa through Artificial Intelligence (AI) Translations: Language, Technology and Indigenous Memory** *(Routledge / OAPEN, 2025)* — Uma Pradhan. Examines community collaboration behind adding Nepal Bhasa to Google Translate and AI-assisted preservation of endangered indigenous memory. [DOI:10.4324/9781003491347-15](https://doi.org/10.4324/9781003491347-15) · [OAPEN PDF](https://library.oapen.org/bitstream/handle/20.500.12657/98672/1/9781040321195.pdf)
+- **A Sociolinguistic Survey of Newar / Nepal Bhasa** *(Tribhuvan University / LinSuN, 2011)* — Tej R. Kansakar et al. Comprehensive sociolinguistic profile of Newar / Nepal Bhasa speakers. [TU PDF](https://portal.tu.edu.np/downloads/Newar_2023_09_20_21_35_07.pdf)
+- **Language Shift in Newar: A Case Study in the Kathmandu Valley** — Bhim Lal Gautam. *Nepalese Linguistics* (NepJOL). [NepJOL Article](https://www.nepjol.info/index.php/lsnj/article/view/41079)
 - *Nepal Bhasa as a Medium of Instruction: A Linguistic Ecology Perspective on Policy Provisions and Community Practices* — *Journal of Nepalese Studies* (NepJOL).
-- *Language Shift in Newar: A Case Study in the Kathmandu Valley* — *Nepalese Linguistics* (NepJOL).
 - *The Role of Radio Nepal in Constructing Newar Linguistic and Cultural Identity* — NepJOL.
