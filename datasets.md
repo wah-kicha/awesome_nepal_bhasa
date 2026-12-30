@@ -7,7 +7,7 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 - [sapradhan/nepalbhasa-corpus](https://github.com/sapradhan/nepalbhasa-corpus) — Scraped Nepal Bhasa Mandal and Nepal Bhasa Times corpus *(needs data updates)*.
 - [DOAIxILPRL-KU/newari_test](https://huggingface.co/datasets/DOAIxILPRL-KU/newari_test) *(Hugging Face)* — Compiled Newari text data for LLM pretraining.
 - [Literature scraped text corpus for Newari language](https://www.kaggle.com/datasets/prageshshrestha/literature-scraped-text-corpus-for-newari-language) *(Kaggle)* — Text-only corpus combining Nwāchā Munā transcripts (no audio) with digitized older Newari literature.
-- **Hugging Face `nepal-bhasa` tag** — Includes community low-resource text/NER uploads (e.g. contributor `SughamKharel`).
+- [Hugging Face `nepal-bhasa` datasets](https://huggingface.co/datasets?search=nepal-bhasa) & [`new` language tag](https://huggingface.co/datasets?other=new) — Includes community low-resource text/NER uploads (e.g. contributor `SughamKharel`).
 
 ## Large Multilingual Corpora Containing `new_Deva` / `new`
 
@@ -38,7 +38,7 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 - [sujankhatiwada4x/English_to_Newari_translator](https://github.com/sujankhatiwada4x/English_to_Newari_translator/blob/main/big_dataset_clean.txt) *(GitHub)* — Cleaned English-to-Newari parallel text file.
 - [prabhashj07/newari_dataset (technology domain)](https://github.com/prabhashj07/newari_dataset/blob/main/data/domains/technology/data_technology.json) *(GitHub)* — Domain-specific technology dataset (JSON).
 - [matinasawr/Newari](https://github.com/matinasawr/Newari/tree/main) *(GitHub)* — Community attempt at Wiktionary-derived Newari data.
-- **OPUS / Tatoeba** — Community-contributed parallel sentences and Wikimedia-derived bitexts for low-resource languages (`new`).
+- [OPUS](https://opus.nlpl.eu/) & [Tatoeba (`new` — Newari)](https://tatoeba.org/en/sentences/show_all_in/new/none) — Community-contributed parallel sentences and Wikimedia-derived bitexts for low-resource languages (`new`).
 - [UDHR (`new`) — OHCHR](https://www.ohchr.org/en/human-rights/universal-declaration/translations/newar) — Official UN / OHCHR Universal Declaration of Human Rights translation in Newari (Nepal Bhasa).
 - [eBible (`new`)](https://ebible.org/find/details.php?id=new) — Digital Newar/Newari Bible texts (Nepal Bible Society / Wycliffe Bible Translators).
 - [Translatewiki.net (`new`)](https://translatewiki.net/wiki/Category:Kathmandu_Valley_Newar) — Open-source software UI localization strings in Nepal Bhasa (`नेपाल भाषा`).

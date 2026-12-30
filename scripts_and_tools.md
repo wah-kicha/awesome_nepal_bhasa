@@ -19,6 +19,18 @@ Tools and standards supporting **Devanagari (`Deva`)**, **Prachalit Nepal Lipi (
 - [Ampixa/nepal-ttf2utf](https://github.com/Ampixa/nepal-ttf2utf) *(GitHub)* — Legacy ASCII-font (Preeti, Kantipur, specialized Nepali/Newari TTF sets) to Unicode conversion package.
 - [nepalbhasa.org](https://nepalbhasa.org/) & [Callijatra Foundation](https://callijatra.org.np/) — Browser-based Devanagari ↔ Nepal Lipi / Ranjana conversion tools.
 
+## PyPI & npm Packages *(Multilingual with `new` / `Newa` / `Ranjana` / Nepal Sambat Support)*
+
+- **PyPI (`pip`)**:
+  - [aksharamukha](https://pypi.org/project/aksharamukha/) *(v2.3)* — Script conversion/transliteration across 120+ scripts including **Newa (Nepal Bhasa)** and **Ranjana (Lantsa)**.
+  - [indic-transliteration](https://pypi.org/project/indic-transliteration/) *(v2.7.6)* — Transliteration and legacy font conversion toolkit (Rust cores via `sanscript`).
+  - [bpemb](https://pypi.org/project/bpemb/) *(v0.3.6)* — Pre-trained Byte-Pair Encoding subword embeddings in 275 languages including **Newari (`new`)**.
+  - [pix2text](https://pypi.org/project/pix2text/) *(v1.1.7)* — Open-source layout/formula/text OCR tool listing **Newari (`new`)** support.
+- **npm**:
+  - [@indic-transliteration/sanscript](https://www.npmjs.com/package/@indic-transliteration/sanscript) *(v2.0.1)* — WebAssembly-backed transliteration library with `newa` and `ranjana` schemes.
+  - [nepali-calendar-panchang](https://www.npmjs.com/package/nepali-calendar-panchang) *(v1.0.2)* — Bikram Sambat / Gregorian / Panchang library including **Nepal Sambat** calculations.
+  - [@opensourcenepal/nepali-calendar-angular](https://www.npmjs.com/package/@opensourcenepal/nepali-calendar-angular) *(v1.3.0)* — Angular calendar component supporting **Nepal Sambat** display.
+
 ## OCR Pipelines
 
 - [anisharyal09/Lipi-Snap](https://github.com/anisharyal09/Lipi-Snap) *(GitHub)* — Deep-learning OCR pipeline for full-word Ranjana script recognition.

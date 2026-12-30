@@ -7,12 +7,12 @@ A curated index of open datasets, multilingual corpora, AI/NLP/ASR models, fonts
 | File | What's inside |
 | --- | --- |
 | [datasets.md](datasets.md) | Newari corpora, multilingual web corpora (`FineWeb-2`, `MADLAD-400`, `Glot500`, `OPUS`/`STEDT`), dictionaries & wordlists (GitHub, HF, Kaggle, Zenodo, CLDF), parallel data, speech/ASR, OCR/manuscripts, images, and calendars |
-| [ai_projects.md](ai_projects.md) | Open-source AI, LLM, IR, ASR, MT, and multimodal models & repos |
-| [scripts_and_tools.md](scripts_and_tools.md) | Fonts (`Nithya Ranjana`, `Noto Sans Newa`), keyboards (`Keyman`, `nepa-keyboard`), font/Unicode converters (`nepal-ttf2utf`), Ranjana/Prachalit OCR (`Lipi-Snap`), and Unicode/CLDR standards |
-| [app_projects.md](app_projects.md) | Open-source mobile/web apps and Google Play Store apps (learning, keyboards, translators) |
-| [papers.md](papers.md) | Academic papers & benchmarks (arXiv, ACL Anthology, NepJOL, historical grammars & dictionaries) |
-| [websites_and_media.md](websites_and_media.md) | Online dictionaries, script revival communities, encyclopedias, digital archives (`archive.org`, `Digital Himalaya`, `Dhamma Digital`), news portals, and translation web tools |
-| [ecosystem_gaps.md](ecosystem_gaps.md) | Known gaps (PyPI, npm, UD treebank, UniMorph) & opportunities for contributors |
+| [ai_projects.md](ai_projects.md) | Open-source AI, LLM, IR, ASR, MT, multilingual encoders (`Glot500`, `GlotLID`, `NLLB-200`), and multimodal models |
+| [scripts_and_tools.md](scripts_and_tools.md) | Fonts (`Nithya Ranjana`, `Noto Sans Newa`), keyboards (`Keyman`, `nepa-keyboard`), converters, PyPI/npm packages (`aksharamukha`, `bpemb`, `sanscript`, Nepal Sambat), OCR, and Unicode/CLDR standards |
+| [app_projects.md](app_projects.md) | Open-source mobile/web apps and Google Play / Apple App Store apps (learning, keyboards, encyclopedias, translators) |
+| [papers.md](papers.md) | Academic papers & benchmarks (ACL Anthology, arXiv, JOHD, Zenodo, NepJOL, historical grammars & dictionaries) |
+| [websites_and_media.md](websites_and_media.md) | Online dictionaries, encyclopedias, script revival, digital archives (`archive.org`, `Archive Nepal`, `NGMCP`, `Bloom Library`, `Dhamma Digital`), diaspora guthis, calendars, news portals, and media |
+| [ecosystem_gaps.md](ecosystem_gaps.md) | Known gaps (dedicated NLP packages, UD treebank, UniMorph, spellchecker/WordNet, parallel `new_Deva`↔`nep_Deva`, open TTS) |
 
 ## Highlights
 

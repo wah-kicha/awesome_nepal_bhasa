@@ -19,3 +19,9 @@ Open-source models, pipelines, and research repositories for **Nepal Bhasa (Newa
 ## Information Retrieval
 
 - [sujalbajra/IR-System-in-Nepal-Bhasa](https://github.com/sujalbajra/IR-System-in-Nepal-Bhasa) *(GitHub, WIP 2026)* — Newari Information Retrieval system *(contact author for complete manuscript)*.
+
+## Multilingual Models & Language ID Covering `new` / `new_Deva`
+
+- [cis-lmu/glotlid](https://huggingface.co/cis-lmu/glotlid) *(Hugging Face)* — Multilingual language identification model covering low-resource `new_Deva` alongside 2,000+ language/script labels.
+- [cis-lmu/glot500-base](https://huggingface.co/cis-lmu/glot500-base) *(Hugging Face)* — Multilingual encoder pretrained on 500+ languages including `new_Deva`.
+- [facebook/nllb-200-distilled-600M](https://huggingface.co/facebook/nllb-200-distilled-600M) *(Hugging Face / Meta)* — Multilingual NMT model suite frequently used as a baseline for low-resource Himalayan/South Asian translation experiments.
