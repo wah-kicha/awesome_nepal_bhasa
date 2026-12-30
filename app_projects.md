@@ -10,6 +10,7 @@
 ### Learning & Education
 - [Nelipi - Learn Newari/Nepali](https://play.google.com/store/apps/details?id=com.nelipi) — Gamified learning app with bite-sized lessons, matching games, listening quizzes, and script tracing (Newa Lipi & Devanagari).
 - [Jojo: Nepal Bhasa (Newari)](https://play.google.com/store/apps/details?id=com.jojonewa.app) — Learning app teaching Nepal Bhasa from English or Nepali via stories, grammar notes, and vocabulary.
+- [Newa Gyankosh](https://play.google.com/store/apps/details?id=com.newagyankosh.app) — Cultural encyclopedia app linked with Nepalbhasa Academy (Nepal Bhasa, English, and Nepali).
 
 ### Keyboards & Typing
 - [Newa Keyboard - Type Newa](https://play.google.com/store/apps/details?id=com.tsokendesigns.newakeyboard) — Android keyboard for typing directly in Prachalit Nepal Lipi.
@@ -20,6 +21,7 @@
 ### Translators & Phrasebooks
 - [Nepal Bhasa Newari Translator](https://play.google.com/store/apps/details?id=com.bj.translatorkinyarwanda) — Phrase/text translation helper with camera/OCR tools.
 - [Nepalbhasa Newari English Tran](https://play.google.com/store/apps/details?id=translatortextvoicetranslator.nepalbhasanewaritoenglishtranslator) — English ↔ Newari translation helper for learners and travelers.
+- [Aksharamukha](https://play.google.com/store/apps/details?id=org.cordova.quasar.aksharamukha) — Multi-script converter supporting Newa (Prachalit), Ranjana, Devanagari, and IAST transliteration.
 
 ## Apple App Store (iOS / iPadOS)
 

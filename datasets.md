@@ -11,10 +11,10 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 
 ## Large Multilingual Corpora Containing `new_Deva` / `new`
 
-- **FineWeb-2** *(Hugging Face)* — Common Crawl–based multilingual corpus with a `new_Deva` split (used for Newari tokenizers and adapted small models).
-- **MADLAD-400** *(Google)* — Audited 400+ language corpus including `new_Deva`; also leveraged by Wikimedia **MinT** for Newari Wikipedia translation.
-- **Glot500** — 500+ language corpus and model suite covering low-resource `new_Deva` (paired with **GlotLID** language ID).
-- **Goldfish (`new_deva`)** *(Hugging Face)* — Monolingual low-resource model family built by pooling sources including Glot500, OSCAR, Wikipedia dumps, and MADLAD-400.
+- [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) *(Hugging Face)* — Common Crawl–based multilingual corpus with a `new_Deva` split (used for Newari tokenizers and adapted small models).
+- [MADLAD-400](https://huggingface.co/datasets/allenai/MADLAD-400) *(Hugging Face / AllenAI & Google)* — Audited 400+ language corpus including `new_Deva`; also leveraged by Wikimedia **MinT** for Newari Wikipedia translation.
+- [Glot500](https://huggingface.co/datasets/cis-lmu/Glot500) *(Hugging Face / CIS-LMU)* — 500+ language corpus and model suite covering low-resource `new_Deva` (paired with **GlotLID** language ID).
+- [Goldfish (`fish-food`)](https://huggingface.co/datasets/goldfish-models/fish-food) *(Hugging Face)* — Monolingual low-resource dataset/model family pooling sources including Glot500, OSCAR, Wikipedia dumps, and MADLAD-400.
 - **Omnilingual ASR** — Speech dataset tagging Newari in Devanagari as `new_Deva`.
 - **Newar Wikipedia dumps** (`new.wikipedia.org`) — Wikimedia XML dumps frequently reused across OPUS, WikiMatrix, and low-resource pretraining.
 - **OSCAR / CulturaX / HPLT** — Large Common Crawl / Internet Archive web corpora pooled alongside the above for low-resource language modeling.
@@ -24,10 +24,11 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 - [Wordlist of Contemporary Kathmandu Newari](https://doi.org/10.5281/zenodo.815581) *(Zenodo)* — Digital wordlist compiled by Ulrike Köhler from *A Dictionary of Contemporary Newari, Newari–English* (Köhler & Shresthacarya, 1994).
 - [Wordlist of Dolakha Newar](https://doi.org/10.5281/zenodo.815510) *(Zenodo)* — Electronic wordlist accompanying Carol Genetti's *A Grammar of Dolakha Newar*.
 - [lexibank/liunewari](https://github.com/lexibank/liunewari) *(GitHub / CLDF)* — Comparative wordlist across 4 Newari varieties, 180 Concepticon concepts (`Sagart-2019-250`), 800+ lexemes, BIPA/CLTS phonetic transcription *(Romanized/IPA)*.
-- [cldf-datasets/wals](https://github.com/cldf-datasets/wals) *(GitHub / CLDF)* — World Atlas of Language Structures typological entries for Newar (`newa1246`).
+- [cldf-datasets/wals](https://github.com/cldf-datasets/wals) *(GitHub / CLDF)* & [WALS Online — Newari (Kathmandu)](https://wals.info/languoid/lect/wals_code_new) — World Atlas of Language Structures typological entries for Newar (`newa1246`).
+- [PHOIBLE — Newar (`newa1246`)](https://phoible.org/languages/newa1246) — Phonological inventory database detailing Newar consonants and vowels.
 - [lexibank/lexibank-analysed](https://github.com/lexibank/lexibank-analysed) *(GitHub / CLDF)* — Cross-linguistic Sino-Tibetan lexical aggregations including Newar.
-- **STEDT (Sino-Tibetan Etymological Dictionary and Thesaurus)** — UC Berkeley historical-comparative database covering Classical and Modern Newari lexical items and sound correspondences.
-- **Glottolog (`newa1246`)** — Genealogical classification, dialect profiles (Kathmandu Valley & Dolakha Newari), and bibliographic index.
+- [STEDT (Sino-Tibetan Etymological Dictionary and Thesaurus)](https://stedt.berkeley.edu/) — UC Berkeley historical-comparative database covering Classical and Modern Newari lexical items and sound correspondences.
+- [Glottolog (`newa1246`)](https://glottolog.org/resource/languoid/id/newa1246) — Genealogical classification, dialect profiles (Kathmandu Valley & Dolakha Newari), and bibliographic index.
 - [mdhrsimon/Nepal-Bhasa-Learning (Newari_Dataset)](https://github.com/mdhrsimon/Nepal-Bhasa-Learning/tree/main/backend/newa_bhasa/Newari_Dataset) *(GitHub)* — Basic Newari words with images, app-ready.
 - [asis2016/nepalbhasa.io (dictionary.csv)](https://github.com/asis2016/nepalbhasa.io/blob/main/assets/dictionary/dictionary.csv) *(GitHub)* — Sample dictionary CSV.
 
@@ -38,9 +39,9 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 - [prabhashj07/newari_dataset (technology domain)](https://github.com/prabhashj07/newari_dataset/blob/main/data/domains/technology/data_technology.json) *(GitHub)* — Domain-specific technology dataset (JSON).
 - [matinasawr/Newari](https://github.com/matinasawr/Newari/tree/main) *(GitHub)* — Community attempt at Wiktionary-derived Newari data.
 - **OPUS / Tatoeba** — Community-contributed parallel sentences and Wikimedia-derived bitexts for low-resource languages (`new`).
-- **UDHR (`new`)** — Official UN / OHCHR Universal Declaration of Human Rights translation in Newari (Nepal Bhasa).
-- **eBible (`new`)** — Digital Newar/Newari Bible texts (Nepal Bible Society / Wycliffe Bible Translators).
-- **Translatewiki.net (`new`)** — Open-source software UI localization strings in Nepal Bhasa (`नेपाल भाषा`).
+- [UDHR (`new`) — OHCHR](https://www.ohchr.org/en/human-rights/universal-declaration/translations/newar) — Official UN / OHCHR Universal Declaration of Human Rights translation in Newari (Nepal Bhasa).
+- [eBible (`new`)](https://ebible.org/find/details.php?id=new) — Digital Newar/Newari Bible texts (Nepal Bible Society / Wycliffe Bible Translators).
+- [Translatewiki.net (`new`)](https://translatewiki.net/wiki/Category:Kathmandu_Valley_Newar) — Open-source software UI localization strings in Nepal Bhasa (`नेपाल भाषा`).
 
 ## Speech & ASR
 
@@ -52,11 +53,11 @@ Curated datasets for **Nepal Bhasa (Newari / `new` / `new_Deva`)** organized by 
 ## OCR, Scripts & Manuscripts
 
 - [OCR Model and Ground Truth for Pracalit (16th–19th c. Manuscripts)](https://doi.org/10.5281/zenodo.6967421) *(Zenodo)* — Ground truth and Transkribus/PyLaia models for historical Sanskrit and Newar manuscripts in Prachalit script.
-- **Rañjanā Lipi Dataset (RLD)** *(Kaggle)* — Isolated character images developed with Nepal Lipi Guthi covering vowels (*Ma:Aakha*), consonants (*Ba:Aakha*), and numerals.
-- **Ranjana script 64×64** *(Kaggle)* — Character-recognition image dataset for Ranjana consonants, vowels, and numerals.
-- **Nepal Script Text Dataset** *(Kaggle)* — Text/character dataset for traditional scripts of Nepal.
+- [Ranjana script 64×64 (Jen Bati)](https://www.kaggle.com/datasets/jenbati/ranjana-script-64) *(Kaggle)* — Character-recognition image dataset for Ranjana consonants, vowels, and numerals.
+- [Ranjana Lipi Dataset (Shyboy123maharjan)](https://www.kaggle.com/datasets/shyboy123maharjan/ranjana-lipi) *(Kaggle)* — Isolated Ranjana Lipi character images covering vowels, consonants, and numerals.
+- [Nepal Script Text Dataset (Svarnimn)](https://www.kaggle.com/datasets/svarnimn/nepal-lipi-text-recognition-dataset) *(Kaggle)* — Text/character dataset for traditional Nepal Script recognition.
 - **Ranjana Script Handwritten Character Dataset (RHCD)** — Public handwritten character dataset introduced by Bati & Dawadi (2023) for CNN recognition *(see [papers.md](papers.md))*.
-- **Nepal Script Ancient Artifacts Dataset** — 5,200+ text lines from stone inscriptions, manuscripts, and copper plates (Nakarmi et al., 2026; *see [papers.md](papers.md)*).
+- **Nepal Script Ancient Artifacts Dataset** — 5,200+ text lines from stone inscriptions, manuscripts, and copper plates *(see [papers.md](papers.md))*.
 
 ## Images & Culture
 

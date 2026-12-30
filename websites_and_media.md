@@ -1,34 +1,64 @@
-# Websites, Digital Archives, Dictionaries & Media
+# Websites, Digital Archives, Dictionaries, Organizations & Media
 
-## Online Dictionaries & Learning Portals
+All links below were individually searched and verified against live pages (dead or hallucinated domains from raw web dumps have been excluded).
+
+## Online Dictionaries, Encyclopedias & Learning Portals
 
 - [nepalbhasa.org (Dabuli)](https://nepalbhasa.org/) — Community platform featuring online Nepal Bhasa–English–Nepali dictionaries, word origins, proverbs, audio pronunciations, dialects (incl. Dolakha & Bhaktapur), learning tools, and script converters.
+- [Newar Cultural Encyclopedia (`newagyankosh.org`)](https://newagyankosh.org/en) — Multilingual cultural encyclopedia covering Newa heritage, crafts, technology, and language *(linked with Nepalbhasa Academy)*.
 - [Callijatra Foundation](https://callijatra.org.np/) — Youth-led calligraphy studio and cultural movement reviving Ranjana and Prachalit Nepal Lipi through digital fonts, tools, festivals, and workshops.
+- [Learn Newari (Semantic Creation)](https://learn-newari.semanticcreation.com/) — Free interactive web app with courses, flashcards, quizzes, and Ranjana Lipi introductions.
+- [Vocabo — Learn Nepalbhasa (Newari)](https://www.vocabo.io/new/en/learn-nepalbhasa-newari) — Free browser tool and phrase guide for learning Nepal Bhasa vocabulary while browsing.
 - [Newar Wikipedia (`new.wikipedia.org`)](https://new.wikipedia.org/) — Open encyclopedia in Nepal Bhasa (also supported by Wikimedia MinT machine translation via MADLAD-400).
-- **Google Translate — Nepalbhasa (Newari)** — Added in Google's 110-language expansion (Devanagari script).
+- [Nepal Bhasa Wiktionary Incubator (`Wt/new`)](https://new.wiktionary.org/) — Wikimedia Incubator test wiki for collaborative Nepal Bhasa dictionary entries.
+- **Google Translate — Nepalbhasa (Newari)** — Added in Google's June 2024 110-language expansion (Devanagari script): [Official Google Blog Announcement](https://blog.google/products-and-platforms/products/translate/google-translate-new-languages-2024/).
 
-## Digital Book & Manuscript Archives
+## Digital Book, Manuscript & Academic Archives
 
-- **Internet Archive (`archive.org`)** — Scanned grammars, dictionaries, and manuscripts, including:
-  - *Nepalbhasa Vyakarana* — Tuyu Bahadur Maharjan (Nepalbhasa Academy)
-  - *Nepalbhasha Vyakarana* — Dr. Sunder Krishna Joshi (Nepal Academy)
-  - *Nepalbhasha Vyakarana* — Shukra Raj Shastri
-  - *Nepali Nepalbhasha Shabdavali* — ed. Krishna Prakash Shrestha
-  - *Nepali–Newa Bhasha Shabdavali* — Bal Krishna Halwai
-  - *Nepalbhāsa: A Monosyllabic Language* — Vishnu Chitrakar
-  - *Nepal Bhasa Saphu* (handwritten Buddhist manuscript)
-- **Digital Himalaya / Archive Nepal** — Himalayan anthropology archives and *Ancient Nepal* journal (epigraphy, historical documents, manuscript studies).
-- **NGMPP / NGMCP (Nepal–German Manuscript Preservation & Cataloguing Projects)** — Over 180,000 microfilmed endangered manuscripts including extensive Newari collections (National Archives Kathmandu, State Library Berlin, BDRC mirrors).
-- **Cambridge Digital Library (South Asian Manuscripts)** — Digitized palm-leaf and paper Newar manuscripts, including bilingual Sanskrit–Newari legal and lexicographical commentaries (*Mānavanyāyaśāstraṭīkā*, *Amarakoṣa*).
-- **Asa Archives (Kathmandu)** — Thousands of historical Newari script manuscripts undergoing UNESCO/Wikimedia-backed open digitization and Transkribus transcription.
-- **Dhamma Digital** — Digitized Buddhist literature and periodicals in Nepal Bhasa (*Dharmakirti*, *Anandabhoomi*).
+- **Internet Archive (`archive.org`)** — Verified digitized grammars, dictionaries, and wordlists:
+  - [A Dictionary of Classical Newari — Kamal P. Malla (ed.)](https://archive.org/details/ADictionaryOfClassicalNewariKamalP.Malla)
+  - [A Dictionary of the Classical Newari — Hans Jørgensen (1936)](https://archive.org/details/adictionaryofclassicalnewaribyhansjorgensen)
+  - [A Grammar of the Classical Newari — Hans Jørgensen (1941)](https://archive.org/details/agrammaroftheclassicalnewarihansjorgensen_202003_471_E)
+  - [A Dictionary of Contemporary Newari — Ulrike Kölver & Ishwarananda Shresthacharya (1994)](https://archive.org/details/a-dictionary-of-contemporary-newari-by-ulrike-kolver-and-ishwarananda-shresthacharya)
+  - [Nepali–Newa Bhasha Shabdavali — Bal Krishna Halwai](https://archive.org/details/nepali-newa-bhasha-shabdavali-by-bal-krishna-halwai)
+  - [Nepali Nepalbhasha Shabdavali — ed. Krishna Prakash Shrestha](https://archive.org/details/nepali-nepalbhasha-shabdavali-edited-by-krishna-prakash-shrestha)
+  - [Nepalbhasha Vyakarana — Sunder Krishna Joshi](https://archive.org/details/NepalbhashaVyakaranaSunderKrishnaJoshi)
+  - [Nepalbhasha Vyakarana — Tuyu Bahadur Maharjan](https://archive.org/details/nepalbhasha-vyakarana-by-tuyu-bahadur-maharjan)
+- [Archive Nepal — Nepalbhasa Manuscript Project](https://www.archivenepal.org/projectmanuscript2) — Open digitization and transcription initiative for historical Nepal Bhasa manuscripts.
+- [Bloom Library — Newar (`new`)](https://bloomlibrary.org/language:new) — Free leveled illustrated digital children's books in Nepal Bhasa.
+- [E-Pustakalaya (OLE Nepal)](https://olenepal.org/digital-learning-solutions/e-pustakalaya/) — Free, offline-friendly digital library hosting educational materials in languages of Nepal.
+- [Dhamma Digital — Nepal Bhasa Archives](https://dhamma.digital/language/nepal-bhasa/) — Digitized Theravada Buddhist literature and periodicals in Nepal Bhasa.
+- [Digital Himalaya](https://www.digitalhimalaya.com/) — Himalayan anthropology archives, journals, and historical documentation.
+- [NGMCP (Nepalese–German Manuscript Cataloguing Project)](https://www.aai.uni-hamburg.de/en/forschung/ngmcp.html) — University of Hamburg cataloguing project succeeding NGMPP (180,000+ microfilmed manuscripts including extensive Newari holdings).
+- [Cambridge Digital Library](https://cudl.lib.cam.ac.uk/) — Digitized South Asian palm-leaf and paper manuscripts, including bilingual Sanskrit–Newar texts.
+- [Nepalbhasha Journal (NepJOL)](https://www.nepjol.info/index.php/nepalbhasha) — Peer-reviewed academic journal dedicated to Nepal Bhasa literature, linguistics, and culture.
+- [European Bulletin of Himalayan Research (EBHR)](https://journals.openedition.org/ebhr/) — Open-access journal publishing major anthropological and heritage studies on Newar society.
+- [Language Resources for Nepal](https://language-resources-nepal.github.io/) — Community-curated catalog of NLP corpora and tools for languages of Nepal.
+- [Thuprai — Nepal Bhasa Children's Books](https://thuprai.com/books/list/newari-children-book/) — Online bookstore listing Nepal Bhasa children's literature.
 
-## Organizations, Learning Channels & Media
+## Organizations & Global Diaspora Guthis
 
-- **Nepal Lipi Guthi** — Epigraphic and script-preservation center teaching and archiving Prachalit Nepal Lipi and Ranjana.
-- **World Newah Organization (WNO)** — International umbrella network (`wnewah.org`) with conferences, cultural events, and community media on YouTube.
-- **nepal-lipi.com** — Step-by-step animated guides for learning Prachalit / Nepal Lipi.
-- **BINAAABI** *(YouTube)* — Beginner-friendly Nepal Bhasa conversational lessons.
-- **Sushant Pradhan Podcast (Ep. 285)** — Interview with Pabitra Kasaa introducing Nepal Bhasa pronunciation, tenses, and vocabulary.
+- [World Newah Organization (WNO)](https://www.wnewah.org/) — Primary global umbrella coordinating Newa organizations, cultural preservation, conventions, and Nepal Bhasa projects, including the [WDB Nhi Pau (WNP) digital translation initiative](https://www.wnewah.org/wnp).
+- [Global Newah Heritage](https://globalnewah.org/) — International network focused on Newa heritage preservation, language classes, and festivals.
+- [Dabuli Foundation](https://www.dabuli.org/) — Community/cultural-tech organization behind `nepalbhasa.org` and Himalayan arts/heritage preservation.
+- [Nepa Pasa Puchah Amerikaye (NPPA)](https://www.nppa-usa.org/) — Washington, D.C. metro area Newa cultural organization (one of the oldest in the US).
+- [Newah Organization of America (NOA)](https://www.newah.org/) — National US umbrella organization with regional chapters.
+- [Pasa Puchah Guthi UK (PPGUK)](https://ppguk.org/) — Major UK-based Newa youth and cultural organization.
+- [Guthi Australia](https://guthiaustralia.org/) — Non-profit preserving Newar language, rituals, music, and heritage across Australia.
+- [Guthi Collections](https://guthicollections.com/) — UK-based cultural resource documenting traditional Newari jewelry and Haku Patasi attire.
+
+## Calendars, News Portals & Cultural Web Projects
+
+- [Nepal Sambat (`nepalsambat.com`)](https://www.nepalsambat.com/) — Lunar calendar portal tracking daily tithi/panchang and Nepal Sambat festivals.
+- [Jatralaya](https://www.jatralaya.com/) — Interactive archive documenting Kathmandu Valley jatras, Nepali Patro, and traditional culture.
+- [Nepal Bhasa Times](https://nepalbhasatimes.com/) — Daily online news portal publishing in Nepal Bhasa.
+- [Elohan Prakashan (Nepalbhasa Portal)](https://elohanprakashan.com.np/) — Nepal Bhasa portal for literary essays, book reviews, and cultural updates.
 - [NepalMandal.com](https://www.nepalmandal.com/) — News, culture, and heritage portal in/about Nepal Mandal and Nepal Bhasa.
-- **Nepal Bhasa Times** — News media published in Nepal Bhasa.
+
+## Communities, YouTube & Podcasts
+
+- [r/Newari (Reddit)](https://www.reddit.com/r/Newari/) — Primary subreddit for the Newa community, dialects, and language questions.
+- [BINAAABI (YouTube)](https://www.youtube.com/c/BINAAABI/videos) — Beginner-friendly Nepal Bhasa conversational lessons and song breakdowns.
+- [Sushant Pradhan Podcast — Ep. 285 with Pabitra Kasaa](https://www.youtube.com/watch?v=SqdD_4nVvUU) — Introductory episode covering Nepal Bhasa pronunciation, tenses, and vocabulary.
+- [Puntay Diaries (YouTube)](https://www.youtube.com/watch?v=OfTRZnPiF1k) — Cultural storytelling channel documenting Newari heritage, legends, and jatras.
+- [AashutoshBrh (YouTube)](https://www.youtube.com/watch?v=vmStljgMQNQ) — Newa skits, commentary, and heritage-focused creator content.

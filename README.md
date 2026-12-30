@@ -17,10 +17,10 @@ A curated index of open datasets, multilingual corpora, AI/NLP/ASR models, fonts
 ## Highlights
 
 - **Speech / ASR**: [Nwāchā Munā](https://github.com/ilprl/nwacha-muna) (~5.4 hrs, 5,727 Devanagari utterances) — [Hugging Face Collection](https://huggingface.co/collections/ilprl-docse/nwacha-muna) · [arXiv:2603.07554](https://arxiv.org/abs/2603.07554)
-- **Translation & Multimodal**: [ampixa/nepa-newa-translator](https://huggingface.co/ampixa/nepa-newa-translator) (Newari–Nepali MT, ASR, LID, TTS) · Google Translate (`Nepalbhasa (Newari)`) · Wikimedia MinT (`MADLAD-400`)
+- **Translation & Multimodal**: [ampixa/nepa-newa-translator](https://huggingface.co/ampixa/nepa-newa-translator) (Newari–Nepali MT, ASR, LID, TTS) · [Google Translate (`Nepalbhasa (Newari)`)](https://blog.google/products-and-platforms/products/translate/google-translate-new-languages-2024/) · Wikimedia MinT ([MADLAD-400](https://huggingface.co/datasets/allenai/MADLAD-400))
 - **Fonts & Script Tools**: [EkType/Nithya-Ranjana](https://github.com/EkType/Nithya-Ranjana) · [Ampixa/nepal-ttf2utf](https://github.com/Ampixa/nepal-ttf2utf) · [anisharyal09/Lipi-Snap](https://github.com/anisharyal09/Lipi-Snap) · [Callijatra](https://github.com/callijatra)
 - **Comparative Lexicons (Zenodo & CLDF)**: [Contemporary Kathmandu Newari](https://doi.org/10.5281/zenodo.815581), [Dolakha Newar](https://doi.org/10.5281/zenodo.815510), [lexibank/liunewari](https://github.com/lexibank/liunewari)
-- **Dictionary, Media & Archives**: [nepalbhasa.org](https://nepalbhasa.org/) · [Callijatra Foundation](https://callijatra.org.np/) · [Newar Wikipedia](https://new.wikipedia.org/) · Internet Archive
+- **Dictionary, Archives & Organizations**: [nepalbhasa.org](https://nepalbhasa.org/) · [Callijatra Foundation](https://callijatra.org.np/) · [Newar Wikipedia](https://new.wikipedia.org/) · [World Newah Organization](https://www.wnewah.org/) · [Archive Nepal](https://www.archivenepal.org/projectmanuscript2) · [Internet Archive](https://archive.org/details/ADictionaryOfClassicalNewariKamalP.Malla)
 
 ## Contributing
 

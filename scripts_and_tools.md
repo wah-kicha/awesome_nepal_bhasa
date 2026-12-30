@@ -31,3 +31,6 @@ Tools and standards supporting **Devanagari (`Deva`)**, **Prachalit Nepal Lipi (
 - **Unicode Block**: [Newa (`U+11400–U+1147F`, PDF Code Chart)](https://www.unicode.org/charts/PDF/U11400.pdf) (Supplementary Multilingual Plane)
 - **BCP 47 script tags**: `new-Deva` / `new_Deva` (Devanagari), `new-Newa` / `new_Newa` (Prachalit Nepal Lipi)
 - **Unicode CLDR**: [unicode-org/cldr](https://github.com/unicode-org/cldr) — Locale data for `new` (sorting, formatting, localization)
+- **r12a Newa Orthography Notes**: [r12a.github.io/scripts/newa/new.html](https://r12a.github.io/scripts/newa/new.html) — W3C-linked orthography, shaping, and layout reference for Newa script.
+- **ScriptSource — Newa**: [scriptsource.org (`Newa`)](https://scriptsource.org/cms/scripts/page.php?item_id=script_detail&key=Newa) — SIL Global technical reference for the Newa script.
+- **Omniglot — Ranjana Script**: [omniglot.com/writing/ranjana.htm](https://www.omniglot.com/writing/ranjana.htm) — Overview of Ranjana writing system glyphs and historical background.
