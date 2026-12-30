@@ -29,6 +29,11 @@ All links below were individually searched and verified against live pages (dead
   - [Ranjana Lipi Varnamala — Hem Raj Shakya et al.](https://archive.org/details/RanjanaLipiVarnamala)
   - [Sankshipta Nepal Lipi Parichaya — Pushpa Ratna](https://archive.org/details/SanksiptaNepalLipi)
   - [Oldest Śrīmad Bhagavad Gītā (1492)](https://archive.org/details/oldest-srimad-bhagavad-gita-1492)
+  - [Jhee (Nepal Bhasa magazine, 1966)](https://archive.org/details/JheeWeMay1966)
+  - [Thaunkanhe (Nepal Bhasa magazine, 1955)](https://archive.org/details/ThaunkanheDilla1075)
+  - [Suddhan Chwegu Sutra — Satya Mohan Joshi](https://archive.org/details/SuddhanChweguSutraBySatyaMohanJoshi)
+  - [Nepalbhasha Nhoo Baakhanya Vikasya Palaa — Janak Lal Vaidya](https://archive.org/details/NepalbhashaNhooBaakhanyaVikasyaPalaaArticleByJanakLalVaidya)
+  - [Gender & Sexuality Terminologies in Nepal Bhasa](https://archive.org/details/nepalbhasa-genderandsexuality)
 - [Archive Nepal — Nepalbhasa Manuscript Project](https://www.archivenepal.org/projectmanuscript2) — Open digitization and transcription initiative for historical Nepal Bhasa manuscripts.
 - [Bloom Library — Newar (`new`)](https://bloomlibrary.org/language:new) — Free leveled illustrated digital children's books in Nepal Bhasa.
 - [E-Pustakalaya (OLE Nepal)](https://olenepal.org/digital-learning-solutions/e-pustakalaya/) — Free, offline-friendly digital library hosting educational materials in languages of Nepal.
